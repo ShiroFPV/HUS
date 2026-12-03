@@ -56,6 +56,12 @@ Loesungen der C-Uebungen (Terminal-Anwendungen, kompiliert mit clang/gcc).
 | `aufgabe_4_9` | Lernende im Struct-Array mit BubbleSort und `strcmp` alphabetisch nach Nachname sortieren |
 | `aufgabe_4_9z` | Struct erweitern (Jahrgang, Grösse) und nach Körpergrösse aufsteigend sortieren |
 
+## Uebung 5 - Modularisierung
+
+| Ordner | Inhalt |
+| --- | --- |
+| `aufgabe_5_1` | Messwerte-Programm in `main.c`, `messwerte.c` und `messwerte.h` aufgeteilt |
+
 ### Zusatz 3.3z - Laufzeitvergleich
 
 `aufgabe_3_3z` sortiert dieselben Zahlen mit BubbleSort und mit `qsort` aus
