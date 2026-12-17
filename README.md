@@ -62,6 +62,16 @@ Loesungen der C-Uebungen (Terminal-Anwendungen, kompiliert mit clang/gcc).
 | --- | --- |
 | `aufgabe_5_1` | Messwerte-Programm in `main.c`, `messwerte.c` und `messwerte.h` aufgeteilt |
 
+## Uebung 6 - Dateien
+
+| Ordner | Inhalt |
+| --- | --- |
+| `aufgabe_6_1` | Quadrate der Zahlen 0..99 mit Kopfzeile in `Quadrate.txt` schreiben |
+| `aufgabe_6_2` | Quader-Parameter (`Laenge`, `Breite`, `Hoehe`) aus `Werte6_2.txt` lesen und Volumen berechnen |
+| `aufgabe_6_3` | AD-Werte (0..255) aus `Messwerte.txt` in Temperaturen (-20 bis 80 °C) umrechnen und in `Temperaturen.txt` schreiben |
+| `aufgabe_6_4` | Funktion `y = sin(x) / x` fuer `-10 <= x <= 10` berechnen und als Semikolon-CSV (`sinc_kurve.csv`) exportieren |
+| `aufgabe_6_4z` | Zusatz: HTML-Seite `MeineWebsite.htm` mit Benutzereingabe (Vorname) generieren |
+
 ### Zusatz 3.3z - Laufzeitvergleich
 
 `aufgabe_3_3z` sortiert dieselben Zahlen mit BubbleSort und mit `qsort` aus
